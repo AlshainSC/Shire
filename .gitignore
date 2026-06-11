@@ -1,0 +1,5 @@
+node_modules/
+dist/
+server/shire.db
+server/shire.db-*
+.DS_Store
